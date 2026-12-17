@@ -138,14 +138,6 @@ Model lưu cạnh thư mục model của Ollama nếu đã chọn, nếu không 
 
 ---
 
-## Chạy từ mã nguồn (cho người phát triển)
+## Báo lỗi, góp ý
 
-Cần Python 3.13 và các gói trong mã (PySide6, numpy, anthropic, winrt, PyAudioWPatch). Chạy `pythonw main.py`. Bộ thu âm theo app `audiotap.exe` dựng từ `audiotap.cs` bằng trình biên dịch C# có sẵn của Windows:
-
-```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize /out:audiotap.exe audiotap.cs
-```
-
-Đóng gói: `dong_goi/DichManHinh.spec` (PyInstaller) → `dong_goi/setup.iss` (Inno Setup) → `dong_goi/phat_hanh.py` (đưa lên GitHub Releases).
-
-> **Quy ước:** mỗi lần ra bản mới, ghi chi tiết đã làm gì, cập nhật gì vào mục **Lịch sử cập nhật** ở trên (mới nhất ở trên cùng).
+Mở [Issue trên GitHub](https://github.com/patto220048/ScreenTransSpeed/issues), mô tả lỗi và đính kèm tệp nhật ký `app.log` (và `whisper.log` nếu lỗi ở dịch giọng nói) trong thư mục **Tài liệu\DichManHinh**. Nhật ký không chứa khóa API.
