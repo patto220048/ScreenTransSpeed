@@ -41,8 +41,8 @@ Claude dịch tốt nhất và đọc được mọi loại chữ trong game, nh
 | `Ctrl+Alt+X` | Dịch vùng quanh con trỏ: rê chuột lên chữ rồi nhấn, không cần kéo |
 | `Ctrl+Alt+R` | Dịch lại vùng vừa quét |
 | `Ctrl+Alt+L` | Bật/tắt **dịch trực tiếp** vùng vừa quét: chữ đổi là tự dịch lại (hợp hội thoại, phụ đề) |
-| `Ctrl+Alt+C` | Dịch chữ đang có trong clipboard |
-| `Ctrl+Alt+T` | Mở **ô gõ chữ** giữa phía trên màn hình: gõ từ/câu rồi Enter là dịch, không cần quét chuột (Shift+Enter xuống dòng, Esc đóng). Trên ô chọn **Từ** (ngôn ngữ gốc, mặc định *Tự nhận*) và **sang** (ngôn ngữ đích): Việt, Anh, Nhật, Hàn, Trung, Pháp, Đức, Tây Ban Nha, Nga, Thái. Bấm **⇄** hoặc **F2** để đảo chiều. Khi để *Tự nhận → Tiếng Việt* mà gõ tiếng Việt, app tự dịch sang ngôn ngữ nước ngoài bạn chọn gần nhất (mặc định tiếng Anh). Bật **Tự chép bản dịch** thì kết quả được chép sẵn — vào khung chat game bấm Ctrl+V. App nhớ lựa chọn cho lần sau |
+| `Ctrl+Alt+C` | Dịch chữ đang có trong clipboard. Đoạn dài (trên 400 ký tự hoặc từ 6 dòng) thì mở cửa sổ **Dịch văn bản dài / tệp** |
+| `Ctrl+Alt+T` | Mở **ô gõ chữ** giữa phía trên màn hình: gõ từ/câu rồi Enter là dịch, không cần quét chuột (Shift+Enter xuống dòng, Esc đóng). Mặc định ô chỉ **một dòng gọn**: bấm nút ngôn ngữ (vd. `Auto → EN`) để đổi ngôn ngữ, đảo chiều, bật/tắt Copy; nút 👁 hiện đủ; nút 📄 mở dịch tệp; chuột phải lên khung để bật/tắt nút 📄 và chế độ gọn. Dán đoạn dài rồi Enter thì mở cửa sổ dịch văn bản. Ở chế độ đầy đủ, trên ô chọn **Từ** (ngôn ngữ gốc, mặc định *Tự nhận*) và **sang** (ngôn ngữ đích): Việt, Anh, Nhật, Hàn, Trung, Pháp, Đức, Tây Ban Nha, Nga, Thái. Bấm **⇄** hoặc **F2** để đảo chiều. Khi để *Tự nhận → Tiếng Việt* mà gõ tiếng Việt, app tự dịch sang ngôn ngữ nước ngoài bạn chọn gần nhất (mặc định tiếng Anh). Bật nút **Copy** (tự chép bản dịch) thì kết quả được chép sẵn — vào khung chat game bấm Ctrl+V. App nhớ lựa chọn cho lần sau |
 | `Ctrl+Alt+V` | Bật/tắt **dịch giọng nói** thành phụ đề (xem mục dưới) |
 | `Ctrl+Alt+H` | Ẩn/hiện khung dịch |
 | `Ctrl+Alt+S` | Chuyển nhanh Claude ↔ model miễn phí |
@@ -58,6 +58,9 @@ Nghe âm thanh đang phát trên máy (video, livestream, game, cuộc gọi) v�
 - **🔊 Nguồn âm thanh** (nút bên trái thanh phụ đề): *Tất cả âm thanh trên máy*, hoặc chỉ một app (vd. chỉ Chrome, bỏ qua Discord). App chưa mở thì thanh ghi "chờ mở…" và tự nghe khi app mở.
 - **⚡ Nhanh:** hiện bản dịch theo cụm từ, không chờ hết câu (chậm hơn lời nói ~0,8 giây thay vì ~2 giây); câu có thể kém trọn ý hơn một chút.
 - Kéo thanh phụ đề để đổi chỗ; nhấp đúp để đặt lại; nút ✕ hoặc `Ctrl+Alt+V` để tắt.
+- **💾** lưu phụ đề phiên này ra `.srt` hoặc `.txt`. Muốn tự lưu mỗi lần: Thiết lập → Hiển thị → *Phụ đề dịch giọng nói*.
+- Cỡ chữ, số dòng, độ đậm nền, dòng chữ gốc: Thiết lập → Hiển thị → *Phụ đề dịch giọng nói*.
+- Máy không có card NVIDIA: bộ nghe chạy bằng CPU (nên bật ⚡ Nhanh); máy không có card rời thì phụ đề dịch bằng Google.
 
 ## Khung dịch
 
@@ -82,10 +85,21 @@ Nghe âm thanh đang phát trên máy (video, livestream, game, cuộc gọi) v�
 - **Giới hạn chi tiêu**: mặc định 5 USD (đổi được). Chạm giới hạn thì app dừng gọi Claude và báo.
 - Khóa API được mã hóa bằng tài khoản Windows của bạn (DPAPI). Nút *Kiểm tra* gọi thử một câu.
 
+## Dịch văn bản dài và tệp
+
+Mở bằng: menu khay **Dịch văn bản dài / tệp…**, nút 📄 trên ô gõ chữ, dán đoạn dài vào ô gõ chữ, hoặc `Ctrl+Alt+C` khi clipboard có đoạn dài.
+
+- Bên trái bản gốc, bên phải bản dịch; hai bên cuộn cùng nhau, cùng số dòng. Dòng nào xong hiện ngay, có nút **Dừng**.
+- **Mở tệp…** hoặc kéo thả tệp vào cửa sổ: `.txt` `.md`, phụ đề `.srt` `.vtt` (giữ số thứ tự và mốc thời gian), Word `.docx` (giữ tiêu đề, bảng, hình), `.pdf` (lấy chữ, lưu bản dịch thành `.txt`; PDF ảnh scan chưa đọc được).
+- Dịch xong tự lưu cạnh tệp gốc, vd. `phim.srt` → `phim.vi.srt`; không ghi đè tệp đã có.
+- Bộ dịch: Hy-MT3 trên máy (miễn phí), Google (miễn phí, cần mạng), Claude Haiku (tốn phí, có ước tính trước).
+
 ## Hồ sơ game
 
 Mỗi game một hồ sơ: **ngữ cảnh** (giúp dịch đúng văn phong), **từ giữ nguyên** (tên riêng, vật phẩm), **bảng thuật ngữ** (ví dụ Life = Máu).
 Điền tên file `.exe` của game thì app tự đổi hồ sơ khi bạn đang chơi game đó. Có sẵn hồ sơ *Path of Exile 2*.
+
+**Thêm hồ sơ tự động** (Thiết lập → Hồ sơ game → **Thêm ▾** → *Từ game trên máy / theo tên game*): app tìm game đang có trên máy, đọc wiki của game (Fandom / wiki.gg) để lập danh sách tên riêng, biệt danh và thuật ngữ (khoảng 1 phút, miễn phí). Tên riêng được giữ nguyên khi dịch và giúp bộ nghe giọng nói nghe đúng tên nhân vật.
 
 ## Tiết kiệm tài nguyên (bật sẵn, tắt ở Thiết lập → Chung → *Ưu tiên game*)
 
